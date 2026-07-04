@@ -16,13 +16,13 @@ import numpy as np
 # print(np.transpose(s))
 # MATPLOTLIB
 
-# x = np.arange(-3.14,3.14)
-# x = np.linspace(0, 2*np.pi, 100)
-# y=np.sin(x)
-# import matplotlib.pyplot as plt
-# plt.plot(x,y)
-# plt.grid()
-# plt.show()
+x = np.arange(-3.14,3.14)
+x = np.linspace(0, 2*np.pi, 100)
+y=np.sin(x)
+import matplotlib.pyplot as plt
+plt.plot(x,y)
+plt.grid()
+plt.show()
 
 
 # solving system of linear equation
@@ -31,29 +31,29 @@ import numpy as np
 # 2x+2y-6z=-5
 # 3x-3y+z=-12
 
-# mat1=np.array([
-#     [10,5,-6],
-#     [2, 2, -6],
-#     [3,-3,1]
-# ])
-# inverse = np.linalg.inv(mat1)
-# mat2=np.array([
-#     [10],[-5],[-12]
-# ])
+mat1=np.array([
+    [10,5,-6],
+    [2, 2, -6],
+    [3,-3,1]
+])
+inverse = np.linalg.inv(mat1)
+mat2=np.array([
+    [10],[-5],[-12]
+])
 
 # # multiply
 
-# solution= np.matmul(inverse,mat2)
-# print(solution)
+solution= np.matmul(inverse,mat2)
+print(solution)
 
 # from matplotlib import pyplot as plt
-# x=[5,2,7]
-# y=[2,16,4]
-# plt.plot(x,y)
-# plt.title('info')
-# plt.ylabel('Y axis')
-# plt.xlabel('X axis')
-# plt.show()
+x=[5,2,7]
+y=[2,16,4]
+plt.plot(x,y)
+plt.title('info')
+plt.ylabel('Y axis')
+plt.xlabel('X axis')
+plt.show()
 
 # pandas
 
