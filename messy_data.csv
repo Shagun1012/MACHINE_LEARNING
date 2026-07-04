@@ -1,0 +1,8 @@
+Name,Age,Gender,Income,City,Date_of_Joining
+Alice,25,Female,50000,New York,6/10/2020
+Bob,,Male,60000,,5/20/2021
+Charlie,30,,80000,Boston,8/15/2019
+David,40,Male,,New York,1/30/2020
+Eva,29,Female,72000,Chicago,
+Alice,25,Female,50000,New York,6/10/2020
+Frank,38,Male,900000,Boston,3/10/2018
